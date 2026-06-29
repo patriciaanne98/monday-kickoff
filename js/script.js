@@ -99,7 +99,7 @@ function playAnimation() {
 }
 
 function showNewMatch() {
-  const match = messages[5];
+  const match = getRandomMessage();
 
   playAnimation();
 
