@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monday Kickoff</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="stadium-flash"></div>
+  <div class="confetti-layer" id="confettiLayer"></div>
+
+  <main class="page">
+    <section class="hero-card" id="heroCard">
+      <p class="tag">⚽ World Cup Inspired</p>
+
+      <img src="assets/fifa-trophy.webp" alt="Trophy" class="trophy" id="trophy" />
+
+      <h1>Monday<br />Kickoff</h1>
+      <p class="subtitle">A small boost for the week.</p>
+
+      <button id="kickoffBtn" class="kickoff-btn">
+        <span class="ball-icon">⚽</span>
+        <span id="buttonText">Kick Off</span>
+      </button>
+
+      <div class="loading hidden" id="loading">
+        <div class="glow-ball">⚽</div>
+        <p>Finding today’s match...</p>
+        <div class="dots"><span></span><span></span><span></span></div>
+      </div>
+
+      <section class="message-card hidden" id="messageCard">
+        <h2 id="messageTitle">🏆 Today's Match</h2>
+        <p id="messageText"></p>
+        <p class="closing">Here's to a great week ahead. ⚽</p>
+      </section>
+
+      <footer>
+        <p>Football unites the world.</p>
+        <p>Kindness unites the workplace.</p>
+      </footer>
+    </section>
+
+    <img src="assets/soccer-ball.jpg" alt="" class="rolling-ball" id="rollingBall" />
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
